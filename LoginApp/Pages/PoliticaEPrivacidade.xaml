@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LoginApp.Pages.PoliticaEPrivacidade"
+             Title="Política de Privacidade"
+             BackgroundColor="#F0F9F8"
+             Padding="20">
+
+    <!-- UM ÚNICO CONTEÚDO RAIZ -->
+    <Grid RowDefinitions="Auto,*">
+
+        <!-- Barra superior -->
+        <!-- Barra superior -->
+        <Grid Grid.Row="0" ColumnDefinitions="Auto,*,Auto" Padding="0" HeightRequest="120">
+            <!-- Voltar no canto superior esquerdo -->
+            <ImageButton Source="casa.png"
+                 BackgroundColor="Transparent"
+                 HeightRequest="100"
+                 WidthRequest="50"
+                 HorizontalOptions="Start"
+                 VerticalOptions="Start"
+                 Clicked="OnVoltarClicked" />
+
+            <!-- Título centralizado -->
+            <Label Grid.Column="1"
+           Text="Política de Privacidade"
+           HorizontalOptions="Center"
+           VerticalOptions="Center"
+           FontSize="30"
+           FontAttributes="Bold"
+           TextColor="Black" />
+
+            <!-- Perfil no canto superior direito -->
+            <ImageButton Grid.Column="2"
+                 Source="perfil.png"
+                 BackgroundColor="Transparent"
+                 HeightRequest="100"
+                 WidthRequest="50"
+                 HorizontalOptions="End"
+                 VerticalOptions="Start"
+                 Clicked="OnPerfilClicked" />
+        </Grid>
+
+
+
+        <!-- Conteúdo -->
+        <ScrollView Grid.Row="1">
+            <Border StrokeShape="RoundRectangle 16"
+                    BackgroundColor="#C6E6E3"
+                    Padding="16">
+                <Label
+                    Text="A Candy Bliss respeita a sua privacidade e está comprometida em proteger suas informações. Coletamos apenas os dados necessários para criar sua conta, personalizar sua experiência e oferecer produtos e conteúdos que combinem com você. Suas informações não serão vendidas e só serão compartilhadas com parceiros de confiança ou quando exigido por lei. Utilizamos medidas de segurança para manter seus dados protegidos e você pode, a qualquer momento, solicitar a atualização ou exclusão deles. Ao utilizar nosso app, você concorda com esta política e com o uso responsável das suas informações."
+                    FontSize="16"
+                    TextColor="#333333" />
+            </Border>
+        </ScrollView>
+
+    </Grid>
+</ContentPage>

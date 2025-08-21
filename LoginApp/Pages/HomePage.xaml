@@ -1,0 +1,264 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LoginApp.Pages.HomePage"
+             BackgroundColor="#F0F4F8"
+             Title="Candy Bliss">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <!-- Cabeçalho: Logo + Pesquisa -->
+            <HorizontalStackLayout Spacing="10" VerticalOptions="Center">
+                <Image Source="logocandy.png" HeightRequest="60" HorizontalOptions="Start" />
+                <Entry Placeholder="Buscar produtos..." HorizontalOptions="FillAndExpand" VerticalOptions="Center" Margin="10,0" WidthRequest="250" BackgroundColor="#FFFFFF" TextColor="#333333" />
+                <ImageButton Source="perfil.png" BackgroundColor="Transparent" HeightRequest="40" WidthRequest="40" VerticalOptions="Center" Clicked="ImageButton_Clicked"/>
+            </HorizontalStackLayout>
+
+            <!-- Categorias -->
+            <HorizontalStackLayout Spacing="20" HorizontalOptions="Center">
+                <VerticalStackLayout HorizontalOptions="Center">
+                    <Frame HeightRequest="70"
+                        WidthRequest="70"
+                        CornerRadius="35"
+                        BackgroundColor="White"
+                        HasShadow="False"
+                        Padding="0">
+                        <Image Source="skincare.png"
+                            Aspect="AspectFill"
+                            HeightRequest="70"
+                            WidthRequest="70">
+                            <Image.Clip>
+                                <EllipseGeometry Center="35,35" RadiusX="35" RadiusY="35"/>
+                            </Image.Clip>
+                        </Image>
+                    </Frame>
+                    <Label Text="Skin Care" TextColor="Black" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout HorizontalOptions="Center">
+                    <Frame HeightRequest="70"
+                        WidthRequest="70"
+                        CornerRadius="35"
+                        BackgroundColor="White"
+                        HasShadow="False"
+                        Padding="0">
+                        <Image Source="rimel.png"  Aspect="AspectFill">
+                            <Image.Clip>
+                                <EllipseGeometry Center="35,35" RadiusX="35" RadiusY="35"/>
+                            </Image.Clip>
+                        </Image>
+                    </Frame>
+                    <Label Text="Rímel"  TextColor="Black" HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+
+
+                <VerticalStackLayout HorizontalOptions="Center">
+                    <Frame HeightRequest="70"
+           WidthRequest="70"
+           CornerRadius="35"
+           BackgroundColor="White"
+           HasShadow="False"
+           Padding="0">
+                        <Image Source="blushsheglam.jpg"
+               Aspect="AspectFill"
+               HeightRequest="70"
+               WidthRequest="70">
+                            <Image.Clip>
+                                <EllipseGeometry Center="35,35" RadiusX="35" RadiusY="35"/>
+                            </Image.Clip>
+                        </Image>
+                    </Frame>
+                    <Label Text="Blush"
+                        TextColor="Black"
+                        HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+
+
+                <VerticalStackLayout HorizontalOptions="Center">
+                    <Frame HeightRequest="70"
+                        WidthRequest="70"
+                        CornerRadius="35"
+                        BackgroundColor="White"
+                        HasShadow="False"
+                        Padding="0">
+                        <Image Source="basederica.png"
+               Aspect="AspectFill"
+               HeightRequest="70"
+               WidthRequest="70">
+                            <Image.Clip>
+                                <EllipseGeometry Center="35,35" RadiusX="35" RadiusY="35"/>
+                            </Image.Clip>
+                        </Image>
+                    </Frame>
+                    <Label Text="Base"
+           TextColor="Black"
+           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+
+            </HorizontalStackLayout>
+
+            <!-- Produtos Avaliados -->
+            <Label Text="Produtos avaliados"
+                   FontSize="22"
+                   FontAttributes="Bold"
+                   TextColor="Black"
+                   Margin="0,10,0,0"/>
+
+            <!-- Grid de Produtos -->
+            <Grid ColumnDefinitions="*,*"
+                  RowSpacing="15"
+                  ColumnSpacing="15">
+
+                <!-- Produto 1 -->
+                <Frame Grid.Column="0" 
+                       BackgroundColor="White"
+                       CornerRadius="20"
+                       Padding="15"
+                       HasShadow="True">
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="gloss.png"
+                               HeightRequest="150"
+                               Aspect="AspectFill"
+                               HorizontalOptions="Center"/>
+                        <Label Text="O blush iluminador adiciona um toque natural de cor e brilho."
+                               FontSize="14"
+                               TextColor="Black"
+                               LineBreakMode="WordWrap"/>
+                        <HorizontalStackLayout Spacing="2">
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Produto 2 -->
+                <Frame Grid.Column="1" 
+                       BackgroundColor="White"
+                       CornerRadius="20"
+                       Padding="15"
+                       HasShadow="True">
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="produto2.png"
+                               HeightRequest="150"
+                               Aspect="AspectFill"
+                               HorizontalOptions="Center"/>
+                        <Label Text="O corretivo define e realça traços com acabamento natural."
+                               FontSize="14"
+                               TextColor="Black"
+                               LineBreakMode="WordWrap"/>
+                        <HorizontalStackLayout Spacing="2">
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Produto 3 -->
+                <Frame Grid.Row="1" Grid.Column="0"
+                       BackgroundColor="White"
+                       CornerRadius="20"
+                       Padding="15"
+                       HasShadow="True">
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="produto3.png"
+                               HeightRequest="150"
+                               Aspect="AspectFill"
+                               HorizontalOptions="Center"/>
+                        <Label Text="O kit tonalidade hidrata e mantém sua pele radiante."
+                               FontSize="14"
+                               TextColor="Black"
+                               LineBreakMode="WordWrap"/>
+                        <HorizontalStackLayout Spacing="2">
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Produto 4 -->
+                <Frame Grid.Row="1" Grid.Column="1"
+                       BackgroundColor="White"
+                       CornerRadius="20"
+                       Padding="15"
+                       HasShadow="True">
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="produto4.png"
+                               HeightRequest="150"
+                               Aspect="AspectFill"
+                               HorizontalOptions="Center"/>
+                        <Label Text="A paleta em formato de coração proporciona cores vibrantes."
+                               FontSize="14"
+                               TextColor="Black"
+                               LineBreakMode="WordWrap"/>
+                        <HorizontalStackLayout Spacing="2">
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Produto 5 -->
+                <Frame Grid.Row="2" Grid.Column="0"
+                       BackgroundColor="White"
+                       CornerRadius="20"
+                       Padding="15"
+                       HasShadow="True">
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="gloss.png"
+                               HeightRequest="150"
+                               Aspect="AspectFill"
+                               HorizontalOptions="Center"/>
+                        <Label Text="Gloss hidratante e colorido para lábios radiantes."
+                               FontSize="14"
+                               TextColor="Black"
+                               LineBreakMode="WordWrap"/>
+                        <HorizontalStackLayout Spacing="2">
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <!-- Produto 6 -->
+                <Frame Grid.Row="2" Grid.Column="1"
+                       BackgroundColor="White"
+                       CornerRadius="20"
+                       Padding="15"
+                       HasShadow="True">
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="po.png"
+                               HeightRequest="150"
+                               Aspect="AspectFill"
+                               HorizontalOptions="Center"/>
+                        <Label Text="Pó compacto suave com cobertura natural e acabamento matte."
+                               FontSize="14"
+                               TextColor="Black"
+                               LineBreakMode="WordWrap"/>
+                        <HorizontalStackLayout Spacing="2">
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                            <Image Source="star_filled.png" HeightRequest="20" WidthRequest="20"/>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+                </Frame>
+
+            </Grid>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

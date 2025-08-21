@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LoginApp.Pages.EsqueciSenha"
+             Title="Esqueci Senha"
+             BackgroundColor="#F0F9F8"
+             Padding="20">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="25" VerticalOptions="CenterAndExpand">
+
+            <!-- Título -->
+            <Label
+                Text="Esqueci minha senha"
+                FontSize="28"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                TextColor="#81BFB7" />
+
+            <!-- Instrução -->
+            <Label
+                Text="Digite seu e-mail cadastrado e enviaremos instruções para redefinir sua senha."
+                FontSize="16"
+                HorizontalOptions="Center"
+                HorizontalTextAlignment="Center"
+                TextColor="Black" />
+
+            <!-- Campo de e-mail -->
+            <Frame
+                BackgroundColor="#C6E6E3"
+                CornerRadius="15"
+                HasShadow="True"
+                Padding="0"
+                Margin="0,10">
+                <Entry
+                    x:Name="txtEmail"
+                    Placeholder="Seu e-mail"
+                    Keyboard="Email"
+                    TextColor="#333333"
+                    Margin="15,0" />
+            </Frame>
+
+            <!-- Botão Enviar -->
+            <Button
+                Text="Enviar"
+                BackgroundColor="#F3A2BE"
+                TextColor="White"
+                FontAttributes="Bold"
+                HeightRequest="50"
+                CornerRadius="15"
+                Clicked="Button_Clicked" />
+
+            <!-- Botão Voltar -->
+            <Button
+                Text="Voltar para Login"
+                BackgroundColor="Transparent"
+                TextColor="#333333"
+                FontAttributes="Bold"
+                Clicked="Button_Clicked" />
+
+            <!-- Botão Política e Privacidade -->
+            <Button
+                Text="Política e Privacidade"
+                BackgroundColor="Transparent"
+                TextColor="#333333"
+                FontAttributes="Bold"
+                Clicked="ButtonPoliticaPrivacidade_Click" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

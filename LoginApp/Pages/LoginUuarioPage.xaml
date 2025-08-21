@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LoginApp.Pages.LoginUuarioPage"
+             Title="Login"
+             BackgroundColor="#F0F9F8"
+             NavigationPage.HasNavigationBar="False"
+             Padding="20">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="25" HorizontalOptions="Center">
+
+            <Image Source="logocandy.png" HeightRequest="180" HorizontalOptions="Center" />
+
+            <Label Text="Faça seu Login!"
+                   TextColor="#F3A2BE"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+
+            <!-- Email -->
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Email ou usuário"
+                       TextColor="#555555"
+                       FontSize="14"
+                       FontAttributes="Bold" />
+                <Frame CornerRadius="20"
+                       Padding="10"
+                       BackgroundColor="#A2D5C6"
+                       HasShadow="True"
+                       HeightRequest="50">
+                    <Grid ColumnDefinitions="40,*">
+                        <Image Source="icon_email.png"
+                               HeightRequest="24"
+                               WidthRequest="24"
+                               VerticalOptions="Center"
+                               HorizontalOptions="Center"/>
+                        <Entry x:Name="txtEmail"
+                               Placeholder="Digite seu Email"
+                               Keyboard="Email"
+                               BackgroundColor="Transparent"
+                               TextColor="#333333"
+                               PlaceholderColor="#E0E0E0"
+                               Grid.Column="1"/>
+                    </Grid>
+                </Frame>
+            </VerticalStackLayout>
+
+            <!-- Senha -->
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Senha"
+                       TextColor="#555555"
+                       FontSize="14"
+                       FontAttributes="Bold" />
+                <Frame CornerRadius="20"
+                       Padding="0"
+                       BackgroundColor="#A2D5C6"
+                       HasShadow="True"
+                       HeightRequest="50">
+                    <Grid ColumnDefinitions="*,50">
+                        <Entry x:Name="txtSenha"
+                               IsPassword="True"
+                               Placeholder="Digite sua senha"
+                               BackgroundColor="Transparent"
+                               TextColor="#333333"
+                               PlaceholderColor="#E0E0E0"
+                               Margin="10,0"
+                               Grid.Column="0"/>
+                        <ImageButton x:Name="btnToggleSenha"
+                                     Source="eye.png"
+                                     Clicked="btnToggleSenha_Clicked"
+                                     BackgroundColor="Transparent"
+                                     Padding="5"
+                                     HorizontalOptions="Center"
+                                     VerticalOptions="Center"
+                                     Grid.Column="1"/>
+                    </Grid>
+                </Frame>
+            </VerticalStackLayout>
+
+            <!-- Botões -->
+            <VerticalStackLayout Spacing="15" HorizontalOptions="Center">
+                <Button Text="Entrar"
+                        TextColor="White"
+                        WidthRequest="250"
+                        BackgroundColor="#F3A2BE"
+                        CornerRadius="20"
+                        FontAttributes="Bold"
+                        x:Name="btnEntrar"
+                        Clicked="btnEntrar_Clicked" />
+
+                <Button Text="Cadastrar"
+                        TextColor="#333333"
+                        WidthRequest="250"
+                        BackgroundColor="#C6E6E3"
+                        CornerRadius="20"
+                        FontAttributes="Bold"
+                        x:Name="btnRegistrar"
+                        Clicked="btnRegistrar_Clicked" />
+
+                <Button Text="Esqueci minha senha" 
+                        TextColor="Black" 
+                        WidthRequest="250" 
+                        x:Name="btnEsqueci" 
+                        BackgroundColor="Transparent" 
+                        Clicked="BtnEsqueci_Clicked"/>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,87 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LoginApp.Pages.Perfil"
+             Title="Perfil"
+             BackgroundColor="#E6F7F2"
+             Padding="20"
+             NavigationPage.HasNavigationBar="False">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20">
+            <HorizontalStackLayout>
+                <ImageButton Source="logocandy.png"
+                             HeightRequest="100"
+                             HorizontalOptions="Start"
+                             Clicked="ImageButton_Clicked"/>
+
+                <Label FontAttributes="Bold" 
+                       FontSize="24" 
+                       HorizontalOptions="Center"
+                       TextColor="#7F8C8D"/>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Spacing="15" HorizontalOptions="Center">
+                <!-- Foto -->
+                <Frame CornerRadius="60" HeightRequest="120" WidthRequest="120"
+                       BackgroundColor="#D6E7E3" 
+                       HasShadow="True">
+                    <Image Source="{Binding FotoPerfil}" Aspect="AspectFill" />
+                </Frame>
+
+                <!-- Nome -->
+                <Label Text="{Binding Nome}" 
+                       FontSize="18"
+                       FontAttributes="Bold" 
+                       TextColor="Black"
+                       VerticalOptions="Center"/>
+            </HorizontalStackLayout>
+
+            <!-- Produtos avaliados -->
+            <Label Text="Produtos avaliados"
+                   TextColor="Black"
+                   FontAttributes="Bold" FontSize="18" 
+                   HorizontalOptions="Center"/>
+
+            <!--<CollectionView ItemsSource="{Binding Produtos}" 
+                            SelectionMode="None">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame BackgroundColor="White" CornerRadius="10" Padding="10" HasShadow="True" Margin="0,5">
+                            <VerticalStackLayout Spacing="5">
+                                <Image Source="{Binding Imagem}" HeightRequest="120" Aspect="AspectFill" />
+                                <Label Text="{Binding Nome}" FontAttributes="Bold" FontSize="16" TextColor="#34495E"/>
+                                <Label Text="{Binding Descricao}" FontSize="14" TextColor="#7F8C8D" LineBreakMode="WordWrap"/>
+                                <Label Text="{Binding Avaliacao}" FontSize="14" TextColor="#FFD700"/>
+                            </VerticalStackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>-->
+
+            <Button Text="Editar Perfil"
+                    TextColor="#333333"
+                    WidthRequest="250"
+                    BackgroundColor="#F3A2BE"
+                    CornerRadius="20"
+                    FontAttributes="Bold"
+                    Clicked="Button_Clicked_1"/>
+
+            <Button Text="Sair"
+                    TextColor="#333333"
+                    WidthRequest="250"
+                    BackgroundColor="#C6E6E3"
+                    CornerRadius="20"
+                    FontAttributes="Bold"
+                    x:Name="btnRegistrar"
+                    Clicked="btnRegistrar_Clicked" />
+
+            <Button
+    Text="Política e Privacidade"
+    BackgroundColor="Transparent"
+    TextColor="#CCCCCC"
+    FontAttributes="Bold"
+    Clicked="Button_Clicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

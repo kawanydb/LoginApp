@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LoginApp.Pages.EditaUsuarioPage"
+             Title="Cadastro"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="#F0F9F8"
+             Padding="20">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="25" HorizontalOptions="Center">
+
+            <!-- Logo -->
+            <Image Source="logocandy.png"
+                   HeightRequest="180"
+                   HorizontalOptions="Center" />
+
+            <!-- Título -->
+            <Label Text="Cadastrar"
+                   TextColor="#333333"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+
+            <!-- Foto de perfil -->
+            <Frame CornerRadius="60" HeightRequest="120" WidthRequest="120"
+                   BackgroundColor="#D6E7E3"
+                   HorizontalOptions="Center"
+                   HasShadow="True">
+                <Image x:Name="imgPerfil" Aspect="AspectFill" Source="default_profile.png"/>
+            </Frame>
+            <Button Text="Selecionar Foto" 
+                    WidthRequest="200"
+                    BackgroundColor="#81BFB7"
+                    TextColor="White"
+                    CornerRadius="20"
+                    Clicked="btnSelecionarFoto_Clicked"/>
+
+            <!-- Nome -->
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Nome"
+                       TextColor="#555555"
+                       FontSize="14"
+                       FontAttributes="Bold" />
+                <Frame CornerRadius="20"
+                       Padding="10"
+                       BackgroundColor="#A2D5C6"
+                       HasShadow="True"
+                       HeightRequest="50">
+                    <Entry x:Name="txtNome"
+                           Text="{Binding Nome}"
+                           Placeholder="Digite seu Nome"
+                           Keyboard="Text"
+                           BackgroundColor="Transparent"
+                           TextColor="#333333"
+                           PlaceholderColor="#E0E0E0"/>
+                </Frame>
+            </VerticalStackLayout>
+
+            <!-- Email -->
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Email"
+                       TextColor="#555555"
+                       FontSize="14"
+                       FontAttributes="Bold" />
+                <Frame CornerRadius="20"
+                       Padding="10"
+                       BackgroundColor="#A2D5C6"
+                       HasShadow="True"
+                       HeightRequest="50">
+                    <Entry x:Name="txtEmail"
+                           Text="{Binding Email}"
+                           Placeholder="Digite seu Email"
+                           Keyboard="Email"
+                           BackgroundColor="Transparent"
+                           TextColor="#333333"
+                           PlaceholderColor="#E0E0E0"/>
+                </Frame>
+            </VerticalStackLayout>
+
+            <!-- Senha -->
+            <VerticalStackLayout Spacing="5">
+                <Label Text="Senha"
+                       TextColor="#555555"
+                       FontSize="14"
+                       FontAttributes="Bold" />
+                <Frame CornerRadius="20"
+                       Padding="0"
+                       BackgroundColor="#A2D5C6"
+                       HasShadow="True"
+                       HeightRequest="50">
+                    <Grid ColumnDefinitions="*,50">
+                        <Entry x:Name="txtSenha"
+                               Text="{Binding Senha}"
+                               IsPassword="True"
+                               Placeholder="Digite sua Senha"
+                               BackgroundColor="Transparent"
+                               TextColor="#333333"
+                               PlaceholderColor="#E0E0E0"
+                               Margin="10,0"
+                               Grid.Column="0"/>
+                        <ImageButton x:Name="btnToggleSenha"
+                                     Source="eye.png"
+                                     Clicked="btnToggleSenha_Clicked"
+                                     BackgroundColor="Transparent"
+                                     Padding="5"
+                                     HorizontalOptions="Center"
+                                     VerticalOptions="Center"
+                                     Grid.Column="1"/>
+                    </Grid>
+                </Frame>
+            </VerticalStackLayout>
+
+            <!-- Botões -->
+            <VerticalStackLayout Spacing="15"
+                                 HorizontalOptions="Center">
+
+                <Button Text="Cadastrar"
+                        TextColor="White"
+                        WidthRequest="250"
+                        BackgroundColor="#F3A2BE"
+                        CornerRadius="20"
+                        FontAttributes="Bold"
+                        x:Name="btnCadastrar"
+                        Clicked="btnCadastrar_Clicked" />
+
+                <Button Text="Voltar"
+                        TextColor="#333333"
+                        WidthRequest="250"
+                        BackgroundColor="#C6E6E3"
+                        CornerRadius="20"
+                        FontAttributes="Bold"
+                        x:Name="btnVoltar"
+                        Clicked="btnVoltar_Clicked" />
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
